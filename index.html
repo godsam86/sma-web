@@ -1,0 +1,697 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>SMK Swasta Budi Nasional Tebing Tinggi</title>
+
+<link href="bootstrap/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="bootstrap-icons/bootstrap-icons.css">
+<link rel="stylesheet" href="css/style.css">
+
+<style>
+    body {
+        padding-top: 0;
+    }
+
+    .navbar-brand {
+        padding-top: 8px;
+        padding-bottom: 8px;
+        height: auto;
+    }
+
+    .navbar-brand img {
+        width: 46px;
+        height: 46px;
+        border-radius: 50%;
+        display: inline-block;
+        vertical-align: middle;
+        margin-right: 8px;
+    }
+
+    .brand-text {
+        display: inline-block;
+        vertical-align: middle;
+        line-height: 1.1;
+        color: #fff;
+        font-size: 12px;
+        font-weight: bold;
+    }
+
+    .brand-text span {
+        display: block;
+    }
+
+    .carousel {
+        margin-top: 20px;
+    }
+
+    .carousel .item img {
+        width: 100%;
+        height: 520px;
+        object-fit: cover;
+    }
+
+    .carousel-caption {
+        background: rgba(0,0,0,.45);
+        padding: 25px;
+        border-radius: 4px;
+        bottom: 90px;
+    }
+
+    .section-padding {
+        padding: 60px 0;
+    }
+
+    .section-alt {
+        background: #f7f7f7;
+    }
+
+    .section-heading {
+        margin-bottom: 35px;
+    }
+
+    .section-title {
+        margin-top: 10px;
+        margin-bottom: 20px;
+        font-weight: bold;
+    }
+
+    .eyebrow-label {
+        display: inline-block;
+        color: #963634;
+        font-weight: bold;
+        text-transform: uppercase;
+        font-size: 12px;
+        letter-spacing: 1px;
+    }
+
+    .about-image,
+    .jurusan-img-wrap img,
+    .news-img-wrap img {
+        width: 100%;
+        height: auto;
+    }
+
+    .feature-card,
+    .jurusan-card,
+    .advantage-card,
+    .news-card,
+    .contact-info-card,
+    .contact-form {
+        background: #fff;
+        border: 1px solid #ddd;
+        padding: 20px;
+        margin-bottom: 20px;
+        border-radius: 4px;
+    }
+
+    .feature-icon,
+    .advantage-icon,
+    .contact-info-icon {
+        font-size: 28px;
+        color: #963634;
+        margin-bottom: 10px;
+    }
+
+    .jurusan-img-wrap img,
+    .news-img-wrap img {
+        height: 190px;
+        object-fit: cover;
+        margin-bottom: 15px;
+    }
+
+    .gallery-img {
+        margin-bottom: 20px;
+    }
+
+    .gallery-img img {
+        width: 100%;
+        height: 190px;
+        object-fit: cover;
+    }
+
+    .map-wrap iframe {
+        width: 100%;
+        height: 350px;
+        border: 0;
+    }
+
+    .contact-info-item {
+        margin-bottom: 20px;
+    }
+
+    .site-footer {
+        background: #222;
+        color: #fff;
+        padding: 45px 0 20px;
+    }
+
+    .site-footer a {
+        color: #fff;
+    }
+
+    .footer-logo {
+        width: 48px;
+        height: 48px;
+        border-radius: 50%;
+        margin-right: 10px;
+    }
+
+    .footer-school-name {
+        font-weight: bold;
+    }
+
+    .footer-links {
+        list-style: none;
+        padding-left: 0;
+    }
+
+    .footer-links li {
+        margin-bottom: 8px;
+    }
+
+    .footer-socials a {
+        display: inline-block;
+        margin-right: 8px;
+        font-size: 18px;
+    }
+
+    .footer-divider {
+        border-color: #444;
+    }
+
+    .footer-copyright {
+        text-align: center;
+        margin-bottom: 0;
+    }
+</style>
+</head>
+
+<body>
+
+<nav class="navbar navbar-inverse">
+    <div class="container">
+
+        <div class="navbar-header">
+            <button type="button"
+                    class="navbar-toggle collapsed"
+                    data-toggle="collapse"
+                    data-target="#bs-example-navbar-collapse-1"
+                    aria-expanded="false">
+
+                <span class="sr-only">Toggle Navigation</span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+            </button>
+
+            <a class="navbar-brand" href="#beranda">
+                <img src="images/logo.jpeg" alt="Logo Sekolah">
+                <span class="brand-text">
+                    <span>SMK SWASTA</span>
+                    <span>BUDI NASIONAL</span>
+                    <span>TEBING TINGGI</span>
+                </span>
+            </a>
+        </div>
+
+        <div class="collapse navbar-collapse" id="bs-example-navbar-collapse-1">
+            <ul class="nav navbar-nav">
+                <li class="active">
+                    <a href="#beranda">
+                        BERANDA
+                        <span class="sr-only">(current)</span>
+                    </a>
+                </li>
+                <li><a href="#profil">PROFIL SEKOLAH</a></li>
+                <li><a href="#jurusan">JURUSAN</a></li>
+                <li><a href="#berita">BERITA</a></li>
+                <li><a href="#kontak">KONTAK</a></li>
+            </ul>
+        </div>
+
+    </div>
+</nav>
+
+<div class="container" id="beranda">
+    <div class="row">
+        <div class="col-md-12">
+
+            <div id="contoh-carousel" class="carousel slide" data-ride="carousel">
+
+                <ol class="carousel-indicators">
+                    <li data-target="#contoh-carousel" data-slide-to="0" class="active"></li>
+                    <li data-target="#contoh-carousel" data-slide-to="1"></li>
+                    <li data-target="#contoh-carousel" data-slide-to="2"></li>
+                    <li data-target="#contoh-carousel" data-slide-to="3"></li>
+                </ol>
+
+                <div class="carousel-inner" role="listbox">
+
+                    <div class="item active">
+                        <img src="images/halaman.jpeg" alt="Halaman Sekolah">
+                        <div class="carousel-caption">
+                            <h1>SMK Swasta Budi Nasional Tebing Tinggi</h1>
+                            <h2>Sekolah Menengah Kejuruan</h2>
+                            <p>Mencetak generasi yang unggul, berkarakter, kompeten, dan siap menghadapi dunia kerja.</p>
+                            <p>
+                                <a class="btn btn-info btn-lg" href="#profil" role="button">Profil Sekolah</a>
+                                <a class="btn btn-danger btn-lg" href="#kontak" role="button">Daftar Sekarang</a>
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="item">
+                        <img src="images/lab.jpeg" alt="Fasilitas Sekolah">
+                        <div class="carousel-caption">
+                            <h1>Fasilitas Modern</h1>
+                            <h2>Lingkungan Belajar Nyaman</h2>
+                            <p>Ruang kelas representatif, laboratorium lengkap, serta suasana sekolah yang mendukung prestasi.</p>
+                            <p>
+                                <a class="btn btn-primary btn-lg" href="#profil" role="button">Selengkapnya</a>
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="item">
+                        <img src="images/wali.jpeg" alt="Tenaga Pendidik">
+                        <div class="carousel-caption">
+                            <h1>Guru Profesional</h1>
+                            <h2>Dibimbing Guru Berpengalaman</h2>
+                            <p>Kurikulum berbasis kompetensi yang relevan dengan kebutuhan dunia industri.</p>
+                            <p>
+                                <a class="btn btn-success btn-lg" href="#profil" role="button">Selengkapnya</a>
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="item">
+                        <img src="images/ukk.jpeg" alt="Bursa Kerja Khusus">
+                        <div class="carousel-caption">
+                            <h1>Bursa Kerja Khusus</h1>
+                            <h2>Siap Kerja, Siap Usaha, Siap Kuliah</h2>
+                            <p>Kemitraan luas dengan dunia usaha dan dunia industri untuk masa depan siswa.</p>
+                            <p>
+                                <a class="btn btn-warning btn-lg" href="#kontak" role="button">Hubungi Kami</a>
+                            </p>
+                        </div>
+                    </div>
+
+                </div>
+
+                <a class="left carousel-control"
+                   href="#contoh-carousel"
+                   role="button"
+                   data-slide="prev">
+                    <span class="glyphicon glyphicon-chevron-left" aria-hidden="true"></span>
+                    <span class="sr-only">Prev</span>
+                </a>
+
+                <a class="right carousel-control"
+                   href="#contoh-carousel"
+                   role="button"
+                   data-slide="next">
+                    <span class="glyphicon glyphicon-chevron-right" aria-hidden="true"></span>
+                    <span class="sr-only">Next</span>
+                </a>
+
+            </div>
+
+        </div>
+    </div>
+</div>
+
+<section id="profil" class="section-padding">
+    <div class="container">
+        <div class="text-center section-heading">
+            <span class="eyebrow-label">Profil Sekolah</span>
+            <h2 class="section-title">Tentang Sekolah</h2>
+        </div>
+
+        <div class="row">
+            <div class="col-md-6">
+                <img src="images/halaman.jpeg" alt="Gedung Sekolah" class="img-responsive about-image">
+            </div>
+
+            <div class="col-md-6">
+                <p>
+                    SMK Swasta Budi Nasional Tebing Tinggi merupakan lembaga pendidikan kejuruan yang berkomitmen
+                    mencetak lulusan yang unggul, berkarakter, kompeten, dan siap bersaing di dunia kerja maupun
+                    dunia usaha.
+                </p>
+
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="bi bi-clock-history"></i></div>
+                    <h5>Sejarah Singkat</h5>
+                    <p>Berdiri dengan semangat mencerdaskan generasi Tebing Tinggi, sekolah kami terus berkembang menjadi rujukan pendidikan kejuruan terpercaya.</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="bi bi-eye-fill"></i></div>
+                    <h5>Visi</h5>
+                    <p>Menjadi SMK unggulan yang menghasilkan lulusan kompeten, berkarakter, dan berdaya saing global.</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="bi bi-check2-circle"></i></div>
+                    <h5>Misi</h5>
+                    <p>Menyelenggarakan pendidikan kejuruan bermutu, membangun karakter siswa, serta menjalin kemitraan dengan dunia industri.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="section-padding section-alt">
+    <div class="container">
+        <div class="row">
+            <div class="col-md-4 text-center">
+                <img src="images/kepala sekolah.jpeg" alt="Kepala Sekolah" class="img-responsive center-block" style="max-width:260px;">
+                <h5><strong>Dora Sitorus, S.Pd</strong></h5>
+                <span class="text-muted">Kepala Sekolah</span>
+            </div>
+
+            <div class="col-md-8">
+                <span class="eyebrow-label">Kata Sambutan</span>
+                <h2 class="section-title">Sambutan Kepala Sekolah</h2>
+                <p>
+                    Assalamu'alaikum Warahmatullahi Wabarakatuh. Puji syukur kami panjatkan atas segala rahmat yang
+                    telah diberikan sehingga SMK Swasta Budi Nasional Tebing Tinggi dapat terus berkontribusi dalam
+                    mencerdaskan kehidupan bangsa melalui pendidikan kejuruan yang berkualitas.
+                </p>
+                <p>
+                    Kami berkomitmen untuk terus meningkatkan mutu pembelajaran, membangun karakter siswa, dan
+                    mempersiapkan lulusan yang siap menghadapi tantangan dunia kerja maupun melanjutkan pendidikan
+                    ke jenjang yang lebih tinggi.
+                </p>
+                <a href="#profil" class="btn btn-primary">Selengkapnya</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="jurusan" class="section-padding">
+    <div class="container">
+        <div class="text-center section-heading">
+            <span class="eyebrow-label">Program Keahlian</span>
+            <h2 class="section-title">Jurusan</h2>
+        </div>
+
+        <div class="row">
+            <div class="col-md-4">
+                <div class="jurusan-card">
+                    <div class="jurusan-img-wrap">
+                        <img src="images/pelayaran.jpeg" alt="Nautika Kepala Niaga" class="img-responsive">
+                    </div>
+                    <h5>Nautika Kepala Niaga</h5>
+                    <p>Membekali peserta didik dengan kompetensi di bidang navigasi, keselamatan pelayaran, pengetahuan kapal, serta keterampilan maritim.</p>
+                    <a href="jurusan-NKN.html" class="btn btn-default">Lihat Detail</a>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="jurusan-card">
+                    <div class="jurusan-img-wrap">
+                        <img src="images/akuntansi.jpeg" alt="Akuntansi" class="img-responsive">
+                    </div>
+                    <h5>Akuntansi</h5>
+                    <p>Mempersiapkan siswa menguasai pencatatan keuangan, perpajakan, dan aplikasi akuntansi modern.</p>
+                    <a href="jurusan-akuntansi.html" class="btn btn-default">Lihat Detail</a>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="jurusan-card">
+                    <div class="jurusan-img-wrap">
+                        <img src="images/manajemen.jpeg" alt="Otomatisasi dan Tata Kelola Perkantoran" class="img-responsive">
+                    </div>
+                    <h5>Otomatisasi &amp; Tata Kelola Perkantoran</h5>
+                    <p>Melatih keterampilan administrasi, kearsipan, dan manajemen perkantoran berbasis teknologi.</p>
+                    <a href="jurusan-otkp.html" class="btn btn-default">Lihat Detail</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="section-padding section-alt">
+    <div class="container">
+        <div class="text-center section-heading">
+            <span class="eyebrow-label">Kenapa Memilih Kami</span>
+            <h2 class="section-title">Keunggulan Sekolah</h2>
+        </div>
+
+        <div class="row">
+            <div class="col-md-4">
+                <div class="advantage-card">
+                    <div class="advantage-icon"><i class="bi bi-person-workspace"></i></div>
+                    <h5>Guru Profesional</h5>
+                    <p>Tenaga pendidik berpengalaman dan bersertifikasi sesuai bidang keahlian.</p>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="advantage-card">
+                    <div class="advantage-icon"><i class="bi bi-cpu-fill"></i></div>
+                    <h5>Laboratorium Lengkap</h5>
+                    <p>Fasilitas praktik yang memadai untuk mendukung kompetensi setiap jurusan.</p>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="advantage-card">
+                    <div class="advantage-icon"><i class="bi bi-wifi"></i></div>
+                    <h5>WiFi Sekolah</h5>
+                    <p>Akses internet cepat untuk menunjang kegiatan belajar dan riset siswa.</p>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="advantage-card">
+                    <div class="advantage-icon"><i class="bi bi-book-half"></i></div>
+                    <h5>Perpustakaan Modern</h5>
+                    <p>Koleksi buku lengkap dan ruang baca yang nyaman bagi seluruh siswa.</p>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="advantage-card">
+                    <div class="advantage-icon"><i class="bi bi-briefcase-fill"></i></div>
+                    <h5>Bursa Kerja Khusus</h5>
+                    <p>Menjembatani lulusan dengan mitra dunia usaha dan dunia industri.</p>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="advantage-card">
+                    <div class="advantage-icon"><i class="bi bi-stars"></i></div>
+                    <h5>Ekstrakurikuler</h5>
+                    <p>Beragam kegiatan pengembangan bakat dan minat di luar jam pelajaran.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="section-padding">
+    <div class="container">
+        <div class="text-center section-heading">
+            <span class="eyebrow-label">Dokumentasi</span>
+            <h2 class="section-title">Galeri Sekolah</h2>
+        </div>
+
+        <div class="row">
+            <div class="col-md-4 gallery-img"><img src="images/ukk.jpeg" alt="Galeri 1" class="img-responsive"></div>
+            <div class="col-md-4 gallery-img"><img src="images/upacara.jpeg" alt="Galeri 2" class="img-responsive"></div>
+            <div class="col-md-4 gallery-img"><img src="images/lab.jpeg" alt="Galeri 3" class="img-responsive"></div>
+            <div class="col-md-4 gallery-img"><img src="images/perpustakaan.jpeg" alt="Galeri 4" class="img-responsive"></div>
+            <div class="col-md-4 gallery-img"><img src="images/wali.jpeg" alt="Galeri 5" class="img-responsive"></div>
+            <div class="col-md-4 gallery-img"><img src="images/olahraga.jpeg" alt="Galeri 6" class="img-responsive"></div>
+        </div>
+    </div>
+</section>
+
+<section id="berita" class="section-padding section-alt">
+    <div class="container">
+        <div class="text-center section-heading">
+            <span class="eyebrow-label">Informasi</span>
+            <h2 class="section-title">Berita Terbaru</h2>
+        </div>
+
+        <div class="row">
+            <div class="col-md-4">
+                <div class="news-card">
+                    <div class="news-img-wrap"><img src="images/akuntansi.jpeg" alt="Berita 1" class="img-responsive"></div>
+                    <span class="news-date"><i class="bi bi-calendar3"></i> 12 Juni 2026</span>
+                    <h5>Pelaksanaan Uji Kompetensi Keahlian (UKK) Tahun 2026</h5>
+                    <p>SMK Swasta Budi Nasional Tebing Tinggi melaksanakan Uji Kompetensi Keahlian sebagai bentuk evaluasi akhir.</p>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="news-card">
+                    <div class="news-img-wrap"><img src="images/upacara.jpeg" alt="Berita 2" class="img-responsive"></div>
+                    <span class="news-date"><i class="bi bi-calendar3"></i> 17 Agustus 2025</span>
+                    <h5>Semarak Peringatan Hari Ulang Tahun Republik Indonesia</h5>
+                    <p>Sekolah menyelenggarakan perlombaan, upacara bendera, dan kegiatan kebersamaan.</p>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="news-card">
+                    <div class="news-img-wrap"><img src="images/olahraga.jpeg" alt="Berita 3" class="img-responsive"></div>
+                    <span class="news-date"><i class="bi bi-calendar3"></i> 28 Mei 2026</span>
+                    <h5>Pelaksanaan Ujian Sekolah Tahun Ajaran 2025/2026</h5>
+                    <p>Seluruh peserta didik kelas XII mengikuti ujian sekolah dengan tertib, disiplin, dan penuh semangat.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="section-padding">
+    <div class="container">
+        <div class="text-center section-heading">
+            <span class="eyebrow-label">Temukan Kami</span>
+            <h2 class="section-title">Lokasi Sekolah</h2>
+        </div>
+
+        <div class="map-wrap">
+            <iframe src="https://www.google.com/maps?q=Tebing%20Tinggi%2C%20Sumatera%20Utara&output=embed"
+                    allowfullscreen
+                    loading="lazy"
+                    title="Lokasi Sekolah"></iframe>
+        </div>
+    </div>
+</section>
+
+<section id="kontak" class="section-padding section-alt">
+    <div class="container">
+        <div class="text-center section-heading">
+            <span class="eyebrow-label">Hubungi Kami</span>
+            <h2 class="section-title">Kontak</h2>
+        </div>
+
+        <div class="row">
+            <div class="col-md-7">
+                <form class="contact-form">
+                    <div class="form-group">
+                        <label>Nama</label>
+                        <input type="text" class="form-control" placeholder="Masukkan nama lengkap">
+                    </div>
+
+                    <div class="form-group">
+                        <label>Email</label>
+                        <input type="email" class="form-control" placeholder="nama@email.com">
+                    </div>
+
+                    <div class="form-group">
+                        <label>Nomor HP</label>
+                        <input type="tel" class="form-control" placeholder="08xxxxxxxxxx">
+                    </div>
+
+                    <div class="form-group">
+                        <label>Subjek</label>
+                        <input type="text" class="form-control" placeholder="Perihal pesan">
+                    </div>
+
+                    <div class="form-group">
+                        <label>Pesan</label>
+                        <textarea class="form-control" rows="5" placeholder="Tulis pesan Anda di sini..."></textarea>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary">Kirim Pesan</button>
+                </form>
+            </div>
+
+            <div class="col-md-5">
+                <div class="contact-info-card">
+                    <div class="contact-info-item">
+                        <div class="contact-info-icon"><i class="bi bi-geo-alt-fill"></i></div>
+                        <h6>Alamat</h6>
+                        <p>Jl. Pendidikan No. 1, Tebing Tinggi, Sumatera Utara</p>
+                    </div>
+
+                    <div class="contact-info-item">
+                        <div class="contact-info-icon"><i class="bi bi-telephone-fill"></i></div>
+                        <h6>Telepon</h6>
+                        <p>(0621) 123-456</p>
+                    </div>
+
+                    <div class="contact-info-item">
+                        <div class="contact-info-icon"><i class="bi bi-envelope-fill"></i></div>
+                        <h6>Email</h6>
+                        <p>info@budinasional.sch.id</p>
+                    </div>
+
+                    <div class="contact-info-item">
+                        <div class="contact-info-icon"><i class="bi bi-clock-fill"></i></div>
+                        <h6>Jam Operasional</h6>
+                        <p>Senin - Sabtu, 07.00 - 15.00 WIB</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<footer class="site-footer">
+    <div class="container">
+        <div class="row">
+            <div class="col-md-4">
+                <p>
+                    <img src="images/logo.jpeg" alt="Logo Sekolah" class="footer-logo">
+                    <span class="footer-school-name">SMK Swasta Budi Nasional Tebing Tinggi</span>
+                </p>
+                <p>Mencetak Generasi yang Unggul, Berkarakter, Kompeten, dan Siap Menghadapi Dunia Kerja.</p>
+            </div>
+
+            <div class="col-md-2">
+                <h6>Menu Cepat</h6>
+                <ul class="footer-links">
+                    <li><a href="#beranda">Beranda</a></li>
+                    <li><a href="#profil">Profil Sekolah</a></li>
+                    <li><a href="#berita">Berita</a></li>
+                    <li><a href="#kontak">Kontak</a></li>
+                </ul>
+            </div>
+
+            <div class="col-md-3">
+                <h6>Jurusan</h6>
+                <ul class="footer-links">
+                    <li><a href="jurusan-NKN.html">Nautika Kepala Niaga</a></li>
+                    <li><a href="jurusan-akuntansi.html">Akuntansi</a></li>
+                    <li><a href="jurusan-otkp.html">Manajemen Perkantoran dan Layanan Bisnis</a></li>
+                </ul>
+            </div>
+
+            <div class="col-md-3">
+                <h6>Kontak</h6>
+                <ul class="footer-links">
+                    <li><i class="bi bi-geo-alt-fill"></i> Jl. Pendidikan No. 1, Tebing Tinggi</li>
+                    <li><i class="bi bi-telephone-fill"></i> (0621) 123-456</li>
+                    <li><i class="bi bi-envelope-fill"></i> info@budinasional.sch.id</li>
+                </ul>
+
+                <div class="footer-socials">
+                    <a href="#"><i class="bi bi-facebook"></i></a>
+                    <a href="#"><i class="bi bi-instagram"></i></a>
+                    <a href="#"><i class="bi bi-youtube"></i></a>
+                    <a href="#"><i class="bi bi-tiktok"></i></a>
+                    <a href="#"><i class="bi bi-whatsapp"></i></a>
+                </div>
+            </div>
+        </div>
+
+        <hr class="footer-divider">
+        <p class="footer-copyright">&copy; 2026 SMK Swasta Budi Nasional Tebing Tinggi. Seluruh Hak Cipta Dilindungi.</p>
+    </div>
+</footer>
+
+<script src="bootstrap/js/jquery.js"></script>
+<script src="bootstrap/js/bootstrap.min.js"></script>
+
+</body>
+</html>
